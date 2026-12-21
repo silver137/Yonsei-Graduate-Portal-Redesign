@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yonsei Portal — Concept Redesign</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Top Header -->
+    <header class="top-header">
+      <div class="header-left">
+        <div class="logo-box">
+          <img
+            src="assets/images/yonsei-logo.png"
+            alt="Yonsei University Logo"
+            class="logo-img"
+          />
+          <div class="logo-text">
+            <span class="logo-title">연세포털서비스</span>
+            <span class="logo-subtitle">YONSEI PORTAL SERVICE</span>
+          </div>
+        </div>
+        <h1 class="section-title">Academic Administration</h1>
+      </div>
+
+      <div class="header-right">
+        <span class="user-info">Jane Doe (1234567890) · English Dept.</span>
+        <span class="session-badge" id="session-timer">59:59</span>
+        <button type="button" class="btn-header">Log out</button>
+      </div>
+    </header>
+
+    <!-- Main View -->
+    <div class="portal-layout">
+      <!-- Left Sidebar -->
+      <aside class="sidebar">
+        <div class="search-wrap">
+          <input
+            type="search"
+            id="menu-search"
+            placeholder="SEARCH"
+            aria-label="Search menus"
+          />
+        </div>
+
+        <div class="sidebar-body">
+          <div class="menu-toggle" role="tablist">
+            <button type="button" class="toggle-btn">Menu</button>
+            <button type="button" class="toggle-btn active">My Menu</button>
+          </div>
+
+          <div class="group-actions">
+            <button type="button" class="action-link">+ Add group</button>
+            <button type="button" class="action-link">Delete group</button>
+          </div>
+
+          <p class="sidebar-hint">
+            Your saved shortcuts will appear here. Use the tabs on the right to
+            browse all Academic Administration menus.
+          </p>
+        </div>
+      </aside>
+
+      <!-- Different Tabs -->
+      <main class="main-area">
+        <nav class="tab-bar" aria-label="Academic administration categories">
+          <button type="button" class="tab active" data-tab="entrance">
+            Entrance into School
+          </button>
+          <button type="button" class="tab" data-tab="registration">
+            Registration
+          </button>
+          <button type="button" class="tab" data-tab="scholarship">
+            Scholarship
+          </button>
+          <button type="button" class="tab" data-tab="exchange">
+            International Student Exchange
+          </button>
+          <button type="button" class="tab" data-tab="dormitory">
+            Dormitory
+          </button>
+          <button type="button" class="tab" data-tab="dormitory-sinchon">
+            Dormitory (Sinchon)
+          </button>
+        </nav>
+
+        <!-- Scrollable Menu -->
+        <div class="workspace-split">
+          <!-- Fixed-width but large and with text wrapping -->
+          <section class="submenu-panel" aria-label="Student menus">
+            <h2 class="submenu-heading">Student</h2>
+
+            <!-- Entrance -->
+            <ul class="submenu-list active" id="panel-entrance">
+              <li>
+                <a href="#">(Successful Applicant) Student Information</a>
+              </li>
+              <li>
+                <a href="#">(Successful Candidate) Upload Required Documents</a>
+              </li>
+            </ul>
+
+            <!-- Registration -->
+            <ul class="submenu-list" id="panel-registration">
+              <li><a href="#">Autonomous Fee Selection</a></li>
+              <li><a href="#">Print Tuition Bill</a></li>
+              <li><a href="#">Print Tuition Payment Confirmation</a></li>
+            </ul>
+
+            <!-- Scholarship -->
+            <ul class="submenu-list" id="panel-scholarship">
+              <li><a href="#">Teaching Assistant Scholarship</a></li>
+            </ul>
+
+            <!-- Exchange students -->
+            <ul class="submenu-list" id="panel-exchange">
+              <li><a href="#">Application for Standard Exchange Program</a></li>
+            </ul>
+
+            <!-- Dormitory -->
+            <ul class="submenu-list" id="panel-dormitory">
+              <li><a href="#">Application (New Student)</a></li>
+              <li><a href="#">Additional Document Registration</a></li>
+              <li><a href="#">Job Information Inquiry</a></li>
+              <li><a href="#">Dormitory Remaining Application</a></li>
+              <li><a href="#">Roommate Application</a></li>
+              <li><a href="#">Hiring / Termination Processing</a></li>
+              <li><a href="#">Overnight Stay Application</a></li>
+              <li><a href="#">Application for Resignation</a></li>
+              <li><a href="#">Employment Confirmation</a></li>
+              <li><a href="#">Payment Receipt</a></li>
+              <li><a href="#">Reading Room Reservation</a></li>
+              <li><a href="#">Reservation of Seminar Room</a></li>
+              <li><a href="#">Dormitory Repair Request</a></li>
+            </ul>
+
+            <!-- Dormitory (Sinchon) -->
+            <ul class="submenu-list" id="panel-dormitory-sinchon">
+              <li><a href="#">APPLICATION</a></li>
+              <li><a href="#">ROOMMATE REQUEST</a></li>
+              <li><a href="#">REFUND / No Employment</a></li>
+              <li><a href="#">MOVE-IN / Joining the Community</a></li>
+              <li><a href="#">REFUND / Refund Application</a></li>
+              <li><a href="#">MOVE-OUT / Resignation</a></li>
+              <li><a href="#">EXTENSION / Extension Request</a></li>
+              <li><a href="#">Dorm Status</a></li>
+              <li><a href="#">Repair Request</a></li>
+              <li><a href="#">Employment Confirmation</a></li>
+              <li><a href="#">Payment Receipt</a></li>
+              <li><a href="#">Seminar Room Reservation</a></li>
+            </ul>
+          </section>
+
+          <!-- Workspace Panel -->
+          <section class="detail-panel">
+            <div class="alert-banner" id="maintenance-banner">
+              <p>
+                <strong>Maintenance Notice:</strong> System access may be
+                unstable daily from 12:00–13:00 and 18:00–19:00 for
+                stabilization.
+              </p>
+              <button
+                type="button"
+                class="banner-close"
+                id="close-banner"
+                aria-label="Dismiss notice"
+              >
+                ✕
+              </button>
+            </div>
+
+            <div class="detail-card">
+              <h2 id="detail-title">Select a menu item</h2>
+              <p id="detail-desc">
+                Click any item in the Student menu on the left to view its
+                details. No more choppy cut off text.
+              </p>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
