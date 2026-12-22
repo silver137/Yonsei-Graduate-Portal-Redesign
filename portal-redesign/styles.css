@@ -307,6 +307,11 @@ body {
   overflow-wrap: break-word;
 }
 
+.submenu-list a:hover {
+  background-color: var(--yonsei-blue-soft);
+  color: var(--yonsei-navy);
+}
+
 .submenu-list a.selected {
   background-color: var(--yonsei-gold-soft);
   border-left: 3px solid var(--yonsei-gold);
