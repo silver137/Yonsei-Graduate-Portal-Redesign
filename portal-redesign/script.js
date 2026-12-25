@@ -68,3 +68,28 @@ if (timerEl) {
     }
   }, 1000);
 }
+// Clickable star button to every item //
+document.querySelectorAll(".submenu-list li").forEach((li) => {
+  const star = document.createElement("button");
+  star.className = "star-btn";
+  star.textContent = "☆";
+  star.onclick = () => {
+    const on = li.classList.toggle("starred");
+    star.textContent = on ? "★" : "☆";
+  };
+  li.append(star);
+});
+
+// switch menues //
+document.querySelectorAll(".toggle-btn").forEach((btn) => {
+  btn.onclick = () => {
+    document
+      .querySelectorAll(".toggle-btn")
+      .forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    document.body.classList.toggle(
+      "my-menu-mode",
+      btn.textContent.trim() === "My Menu",
+    );
+  };
+});

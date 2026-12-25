@@ -336,6 +336,37 @@ body {
   color: var(--yonsei-navy-dark);
 }
 
+.submenu-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.submenu-list li a {
+  flex: 1;
+}
+
+/* On "My Menu" hide unstarred items shows 1 big */
+body.my-menu-mode .submenu-list {
+  display: flex;
+}
+body.my-menu-mode .submenu-list li:not(.starred) {
+  display: none;
+}
+
+/* star style */
+.star-btn {
+  background: none;
+  border: none;
+  color: #b0bac9;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+}
+
+.submenu-list li.starred .star-btn {
+  color: var(--yonsei-gold);
+}
+
 /* Right Panel */
 .detail-panel {
   background-color: var(--bg-page);
